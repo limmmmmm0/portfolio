@@ -76,6 +76,9 @@
 
 /* 가변: font-family: 'PretendardVariable'; font-variation-settings: "weight" 400; */
 
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
 body{
     font-family: 'Pretendard'; 
     font-weight: 300;
