@@ -95,7 +95,7 @@ margin 0 위,아래 auto는 좌우*/
         max-width: 1200px;
         margin: 0 auto;
         padding: 0 40px;
-    ]
+    }
     .nav{
         display: flex;
         justify-content: space-between;
@@ -114,6 +114,7 @@ margin 0 위,아래 auto는 좌우*/
         gap: 8px;
         font-size: 18px;
     }
-    
-    }
 }
+    
+    
+    
