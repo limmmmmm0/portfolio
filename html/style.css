@@ -1,3 +1,5 @@
+*{box-sizing: border-box;}
+
 #greeting{
     color: steelblue;
 }
@@ -80,6 +82,37 @@
 
 
 body{
+    margin: 0;
+    padding: 0;
     font-family: 'Pretendard'; 
     font-weight: 300;
 }
+
+/*1칼럼 폭: 모든 섹션에서 재사용
+margin 0 위,아래 auto는 좌우*/
+.container[
+    .container[
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 40px;
+    ]
+    .nav{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 96px;
+    }
+    .nav ul{
+        display: flex;
+        gap: 32px;
+        list-style: none;
+        margin: 0;
+    }
+    .nav a{
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 18px;
+    }
+    
+]
